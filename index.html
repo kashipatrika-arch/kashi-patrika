@@ -23,7 +23,7 @@ html[lang='hi'] body,html[lang='hi'] .nav a,html[lang='hi'] .footnav a,html[lang
 <div class="actions"><button class="lang active" id="enBtn">EN</button><button class="lang" id="hiBtn">हिंदी</button><button class="iconbtn menu" id="menuBtn" aria-label="Open menu">☰</button></div>
 </div><nav class="wrap mobile" id="mobileNav"><a href="#home" data-en="Home" data-hi="मुखपृष्ठ">Home</a><a href="#kashi" data-en="Kashi" data-hi="काशी">Kashi</a><a href="#spirituality" data-en="Spirituality" data-hi="अध्यात्म">Spirituality</a><a href="#heritage" data-en="Heritage" data-hi="धरोहर">Heritage</a><a href="#travel" data-en="Travel" data-hi="यात्रा">Travel</a><a href="#perspectives" data-en="Perspectives" data-hi="दृष्टिकोण">Perspectives</a><a href="#about" data-en="About" data-hi="परिचय">About</a></nav></header>
 <main>
-<section class="hero" id="home"><div class="wrap hero-inner"><div class="eyebrow" data-en="A digital journal from the heart of India" data-hi="भारत के हृदय से एक डिजिटल पत्रिका">A digital journal from the heart of India</div><h1>Kashi Patrika</h1><p data-en="Stories of a city that lives beyond time." data-hi="उस नगरी की कथाएँ, जो समय से परे जीवित है।">Stories of a city that lives beyond time.</p><a class="cta" href="#stories" data-en="Explore the stories" data-hi="कहानियाँ पढ़ें">Explore the stories <span>→</span></a></div></section>
+<section class="hero" id="home"><div class="wrap hero-inner"><div class="eyebrow" data-en="A digital journal from the heart of India" data-hi="भारत के हृदय से एक डिजिटल पत्रिका">A digital journal from the heart of India</div><h1 data-en="Kashi Patrika" data-hi="काशी पत्रिका">Kashi Patrika</h1><p data-en="Stories of a city that lives beyond time." data-hi="उस नगरी की कथाएँ, जो समय से परे जीवित है।">Stories of a city that lives beyond time.</p><a class="cta" href="#stories" data-en="Explore the stories" data-hi="कहानियाँ पढ़ें">Explore the stories <span>→</span></a></div></section>
 <section class="strip"><div class="wrap cats"><a class="cat" href="#kashi"><span>🛕</span><b data-en="Kashi" data-hi="काशी">Kashi</b><small data-en="Temples & Ghats" data-hi="मंदिर और घाट">Temples & Ghats</small></a><a class="cat" href="#spirituality"><span>ॐ</span><b data-en="Spirituality" data-hi="अध्यात्म">Spirituality</b><small data-en="Wisdom & Practice" data-hi="ज्ञान और साधना">Wisdom & Practice</small></a><a class="cat" href="#heritage"><span>🏛</span><b data-en="Heritage" data-hi="धरोहर">Heritage</b><small data-en="History & Culture" data-hi="इतिहास और संस्कृति">History & Culture</small></a><a class="cat" href="#travel"><span>🧭</span><b data-en="Travel" data-hi="यात्रा">Travel</b><small data-en="Sacred Journeys" data-hi="तीर्थ यात्राएँ">Sacred Journeys</small></a><a class="cat" href="#perspectives"><span>🪷</span><b data-en="Perspectives" data-hi="दृष्टिकोण">Perspectives</b><small data-en="Ideas & Insights" data-hi="विचार और अंतर्दृष्टि">Ideas & Insights</small></a></div></section>
 <section class="wrap section" id="stories"><div class="section-head"><div><h2 data-en="Stories to explore" data-hi="पढ़ने योग्य कथाएँ">Stories to explore</h2><p data-en="Places, traditions and ideas that invite a closer look." data-hi="स्थान, परंपराएँ और विचार—जिन्हें गहराई से जानना चाहिए।">Places, traditions and ideas that invite a closer look.</p></div><input class="search" id="search" type="search" placeholder="Search stories, places, ideas…"></div>
 <div class="layout"><div class="grid" id="storyGrid"></div><aside class="aside"><div><blockquote data-en="“Kashi is not merely a place to visit; it is a world to understand.”" data-hi="“काशी केवल घूमने का स्थान नहीं; यह समझने योग्य एक संसार है।”">“Kashi is not merely a place to visit; it is a world to understand.”</blockquote><h3 data-en="Stay curious." data-hi="जिज्ञासु बने रहें।">Stay curious.</h3><p data-en="Follow the stories, places and living traditions that make Kashi extraordinary." data-hi="काशी को विशिष्ट बनाने वाली कथाओं, स्थानों और जीवंत परंपराओं से जुड़ें।">Follow the stories, places and living traditions that make Kashi extraordinary.</p><a class="cta" href="#about" data-en="About the journal →" data-hi="पत्रिका के बारे में →">About the journal →</a></div><p>॥ हर हर महादेव ॥</p></aside></div></section>
@@ -59,8 +59,28 @@ search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();r
 document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{const key=a.dataset.filter;search.value=key;render(stories.filter(s=>s.key===key||s.key.includes(key)));}));
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileNav').classList.toggle('open'));
-function language(lang){currentLang=lang;document.querySelectorAll('[data-en]').forEach(el=>{const value=el.dataset[lang]||el.dataset.en;const textNode=[...el.childNodes].find(n=>n.nodeType===Node.TEXT_NODE&&n.textContent.trim());if(textNode)textNode.textContent=value;else if(!el.children.length)el.textContent=value;});document.getElementById('search').placeholder=lang==='hi'?'कहानियाँ, स्थान और विचार खोजें…':'Search stories, places, ideas…';document.getElementById('enBtn').classList.toggle('active',lang==='en');document.getElementById('hiBtn').classList.toggle('active',lang==='hi');document.documentElement.lang=lang;document.title=lang==='hi'?'काशी पत्रिका | शाश्वत नगरी की कथाएँ':'Kashi Patrika | Stories from the Eternal City';render(stories);if(!document.getElementById('modal').hidden){const title=document.getElementById('modalTitle').textContent;const active=stories.find(s=>s.title===title||s.hiTitle===title);if(active)openStory(active);}}
-document.getElementById('enBtn').addEventListener('click',()=>language('en'));document.getElementById('hiBtn').addEventListener('click',()=>language('hi'));
+function setLanguage(lang){
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.title = lang === 'hi' ? 'काशी पत्रिका | शाश्वत नगरी की कथाएँ' : 'Kashi Patrika | Stories from the Eternal City';
+  document.querySelectorAll('[data-en][data-hi]').forEach(function(el){
+    el.textContent = lang === 'hi' ? el.getAttribute('data-hi') : el.getAttribute('data-en');
+  });
+  const searchBox = document.getElementById('search');
+  searchBox.placeholder = lang === 'hi' ? 'कहानियाँ, स्थान और विचार खोजें…' : 'Search stories, places, ideas…';
+  document.getElementById('enBtn').classList.toggle('active', lang === 'en');
+  document.getElementById('hiBtn').classList.toggle('active', lang === 'hi');
+  document.getElementById('enBtn').setAttribute('aria-pressed', String(lang === 'en'));
+  document.getElementById('hiBtn').setAttribute('aria-pressed', String(lang === 'hi'));
+  render(stories);
+  if (!document.getElementById('modal').hidden) {
+    const titleNow = document.getElementById('modalTitle').textContent;
+    const activeStory = stories.find(function(item){ return item.title === titleNow || item.hiTitle === titleNow; });
+    if (activeStory) openStory(activeStory);
+  }
+}
+document.getElementById('enBtn').onclick = function(){ setLanguage('en'); };
+document.getElementById('hiBtn').onclick = function(){ setLanguage('hi'); };
 render(stories);
 </script>
 </body></html>
