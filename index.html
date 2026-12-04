@@ -50,6 +50,41 @@ nav{display:flex;align-items:center;gap:22px}nav a{font:600 13px var(--sans);col
 footer{background:#21100f;color:#e8d9c2;padding:45px 0 20px}.foot-top{display:flex;justify-content:space-between;gap:35px;padding-bottom:30px;border-bottom:1px solid #ffffff25}.foot-brand{font:700 27px var(--serif);color:#fff}.foot-top p{max-width:460px;color:#c9b8a4;font:13px/1.8 var(--hindi)}.foot-top .en{font:13px/1.8 var(--sans)}.foot-links{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--gold-light)}.copyright{text-align:center;padding-top:18px;color:#a99682;font:11px var(--sans)}
 @media(max-width:980px){.masthead{flex-wrap:wrap;padding:14px 0}.masthead nav{order:3;width:100%;justify-content:center;gap:18px;padding-bottom:6px}.feature-layout{grid-template-columns:1fr}.side-stories{grid-template-columns:repeat(3,1fr)}.side-story{grid-template-columns:1fr;border:0}.side-story img{height:130px}.category-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){.wrap{width:min(100% - 30px,1180px)}.masthead{min-height:0;gap:10px}.brand-name{font-size:22px}.seal{width:40px;height:40px}.masthead nav{overflow-x:auto;justify-content:flex-start;gap:17px;padding:8px 0 12px}.masthead nav a{font-size:12px}.lang-label{padding:6px 9px;font-size:11px}.hero{min-height:510px;background-position:58% center}.hero:before{background:linear-gradient(90deg,#1b0d0de8,#24120db5 75%,#24120d70)}.hero-inner{padding:68px 0}.hero h1{font-size:51px}.hero .hi{font-size:43px}.section{padding:48px 0}.section-head{display:block}.section-head h2{font-size:31px}.category-grid{grid-template-columns:repeat(2,1fr);gap:9px}.category{padding:16px 8px}.feature-main{min-height:390px}.feature-copy{padding:20px}.side-stories{grid-template-columns:1fr}.side-story{grid-template-columns:112px 1fr}.side-story img{height:100px}.article-grid{grid-template-columns:1fr}.article-card .thumb{height:220px}.about-grid{grid-template-columns:1fr;gap:24px}.about-image{height:260px}.about-copy h2{font-size:31px}.foot-top{display:block}.foot-links{margin-top:20px}}
+
+/* Editorial redesign: a clear daily-news desk alongside the independent magazine */
+.brand-name{font-size:24px;letter-spacing:-.7px}
+.brand-sub{font-size:10px;line-height:1.5}
+.hero h1{font-size:clamp(48px,6.5vw,78px)}
+.hero .hi{font-size:clamp(42px,5.8vw,68px);line-height:1.32}
+.daily-desk{background:#f4eee4;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:44px 0}
+.daily-topline{display:flex;justify-content:space-between;gap:20px;align-items:center;border-bottom:2px solid var(--wine);padding-bottom:14px;margin-bottom:22px}
+.daily-topline h2{font:700 clamp(26px,3.5vw,38px)/1.3 var(--hindi);color:var(--wine);margin:0}
+.daily-topline .en-title{font:700 clamp(23px,3vw,32px)/1.2 var(--serif);color:var(--wine)}
+.daily-topline .edition-date{font:700 11px var(--sans);letter-spacing:.12em;color:var(--muted);text-align:right}
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px}
+.news-lead,.news-mini{background:#fffdf8;border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;min-height:190px}
+.news-lead{background:var(--wine);color:#fff}
+.news-label{font:700 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.news-lead h3{font:700 26px/1.4 var(--hindi);margin:12px 0}
+.news-lead .en{font:700 23px/1.25 var(--serif)}
+.news-lead p{font:14px/1.8 var(--hindi);color:#f2e5d5;margin:0 0 18px}
+.news-lead .en-desc{font:14px/1.65 var(--sans);color:#f2e5d5}
+.news-mini h3{font:700 20px/1.4 var(--hindi);color:var(--wine);margin:10px 0}
+.news-mini .en{font:700 19px/1.3 var(--serif)}
+.news-mini p{font:13px/1.75 var(--hindi);color:var(--muted);margin:0 0 14px}
+.news-mini .en-desc{font:13px/1.65 var(--sans)}
+.news-action{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font:700 12px var(--sans);letter-spacing:.05em;color:var(--gold-light)}
+.news-mini .news-action{color:var(--wine)}
+.daily-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.daily-footer p{margin:0;color:var(--muted);font:13px/1.7 var(--hindi)}
+.daily-footer .en{font:13px/1.6 var(--sans)}
+.daily-cta{background:var(--gold);color:#24130f;padding:12px 18px;font:700 12px var(--sans);letter-spacing:.04em;white-space:nowrap}
+.magazine-divider{display:flex;align-items:center;gap:18px;margin:0 0 24px}
+.magazine-divider:before,.magazine-divider:after{content:"";height:1px;background:var(--line);flex:1}
+.magazine-divider span{font:700 11px var(--sans);letter-spacing:.2em;color:var(--gold)}
+@media(max-width:800px){.news-grid{grid-template-columns:1fr 1fr}.news-lead{grid-column:1/-1}}
+@media(max-width:640px){.brand-name{font-size:21px}.brand-sub{font-size:9px}.hero h1{font-size:48px}.hero .hi{font-size:40px}.daily-desk{padding:34px 0}.daily-topline{align-items:flex-start}.daily-topline .edition-date{font-size:9px}.news-grid{grid-template-columns:1fr}.news-lead{grid-column:auto}.news-lead h3{font-size:23px}.daily-footer{align-items:flex-start;flex-direction:column}}
+
 </style>
 
 <!-- Google tag (gtag.js) - Google Analytics 4 -->
@@ -72,7 +107,8 @@ footer{background:#21100f;color:#e8d9c2;padding:45px 0 20px}.foot-top{display:fl
 <a class="brand" href="#home"><span class="seal">ॐ</span><span><div class="brand-name">Kashi Patrika</div><div class="brand-sub"><span class="hi">शाश्वत नगरी की कथाएँ</span><span class="en">Stories from the Eternal City</span></div></span></a>
 <nav aria-label="Main navigation">
 <a href="#home"><span class="hi">मुखपृष्ठ</span><span class="en">Home</span></a>
-<a href="#sections"><span class="hi">विभाग</span><span class="en">Sections</span></a>
+<a href="news.html"><span class="hi">दैनिक समाचार</span><span class="en">Daily News</span></a>
+<a href="#sections"><span class="hi">पत्रिका विभाग</span><span class="en">Magazine</span></a>
 <a href="library.html"><span class="hi">108 लेख</span><span class="en">108 Articles</span></a><a href="civic-reading-room.html"><span class="hi">नागरिक विमर्श</span><span class="en">Civic Essays</span></a><a href="#stories"><span class="hi">चयनित लेख</span><span class="en">Featured</span></a>
 <a href="daily-edition-2026-12-05.html"><span class="hi">आज का अंक</span><span class="en">Daily Edition</span></a>
 <a href="archive.html"><span class="hi">मूल लेख संग्रह</span><span class="en">Original Archive</span></a>
@@ -89,6 +125,18 @@ footer{background:#21100f;color:#e8d9c2;padding:45px 0 20px}.foot-top{display:fl
 <a class="hero-link" href="#stories"><span class="hi">कथाओं की यात्रा शुरू करें　→</span><span class="en">EXPLORE THE STORIES　→</span></a>
 </div></section>
 <div class="ticker"><span class="hi">खोजें · जानें · अनुभव करें　✦　काशी से भारत तक, विरासत की अनकही कथाएँ</span><span class="en">EXPLORE · LEARN · EXPERIENCE　✦　Untold stories of heritage, from Kashi to India</span></div>
+
+<section class="daily-desk" id="daily-news"><div class="wrap">
+<div class="daily-topline"><div><div class="kicker">THE DAILY NEWSROOM · दैनिक समाचार कक्ष</div><h2 class="hi">आज काशी में क्या नया है?</h2><div class="en en-title">The Daily Kashi Briefing</div></div><div class="edition-date">SATURDAY<br>05 DECEMBER 2026</div></div>
+<div class="news-grid">
+<a class="news-lead" href="daily-edition-2026-12-05.html"><div class="news-label">TODAY'S EDITION · आज का अंक</div><h3 class="hi">काशी की आज की 18 प्रमुख खबरें — शहर, समाज, संस्कृति और जनजीवन</h3><div class="en"><h3>18 stories shaping Kashi today — city, society, culture and public life</h3></div><p class="hi">छह विषयगत खंडों में तैयार द्विभाषी दैनिक अंक। खबरें संक्षेप में पढ़ें और हर विषय पर विस्तार से जाएँ।</p><p class="en en-desc">A bilingual daily edition across six carefully curated sections. Scan the headlines, then read each story in full.</p><span class="news-action"><span class="hi">पूरा दैनिक अंक पढ़ें　→</span><span class="en">READ THE FULL EDITION　→</span></span></a>
+<a class="news-mini" href="daily-edition-2026-12-05.html#section-1"><div class="news-label">CITY & PUBLIC LIFE</div><h3 class="hi">काशी, समाज और जनजीवन</h3><div class="en"><h3>Kashi, Society & Public Life</h3></div><p class="hi">संत रविदास जयंती वर्ष, मंदिर संरक्षण और शहर से जुड़ी प्रमुख खबरें।</p><p class="en en-desc">Ravidas anniversary-year events, temple conservation and civic developments.</p><span class="news-action"><span class="hi">खंड पढ़ें →</span><span class="en">EXPLORE SECTION →</span></span></a>
+<a class="news-mini" href="daily-edition-2026-12-05.html#section-2"><div class="news-label">CULTURE & IDEAS</div><h3 class="hi">संस्कृति, ज्ञान और काशी–तमिल संबंध</h3><div class="en"><h3>Culture, Knowledge & Kashi–Tamil Connections</h3></div><p class="hi">काशी तमिल संगमम, शिक्षा, भाषा और सांस्कृतिक संवाद।</p><p class="en en-desc">Kashi Tamil Sangamam, education, language and cultural exchange.</p><span class="news-action"><span class="hi">खंड पढ़ें →</span><span class="en">EXPLORE SECTION →</span></span></a>
+</div>
+<div class="daily-footer"><p class="hi">दैनिक समाचार और गंभीर पत्रिका—दो अलग संपादकीय अनुभव, एक ही प्रकाशन।</p><p class="en">Fast, useful daily reporting and considered magazine reading—two distinct editorial experiences.</p><a class="daily-cta" href="news.html"><span class="hi">समाचार कक्ष खोलें　→</span><span class="en">ENTER THE NEWSROOM　→</span></a></div>
+</div></section>
+<div class="magazine-divider"><span>THE MAGAZINE · पत्रिका</span></div>
+
 <section class="section" id="sections"><div class="wrap">
 <div class="section-head"><div><div class="kicker">THE JOURNAL</div><h2><span class="hi">हमारे विषय</span><span class="en">Explore the Journal</span></h2><p class="section-intro hi">छह दृष्टिकोण, एक साझा जिज्ञासा—भारत की सभ्यता, चेतना और जीवन को समझने की।</p><p class="section-intro en">Six perspectives, one shared curiosity: understanding India's civilisation, consciousness and living culture.</p></div></div>
 <div class="category-grid">
